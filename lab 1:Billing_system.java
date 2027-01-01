@@ -30,15 +30,19 @@ public class Billing_system {
         Final_amount = Total_amount - Discount;
 
         System.out.println("======Final Bill======");
-        System.out.println("Product Name : " + Name);
-        System.out.println("Quantity     : " + Quantity);
-        System.out.println("Rate         : Rs. " + Rate);
-        System.out.println("Total Amount : Rs. " + Total_amount);
-        System.out.println("Discount     : Rs. " + Discount);
+        System.out.println("Product Name     : " + Name);
+        System.out.println("Product Quantity : " + Quantity);
+        System.out.println("Product Rate     : Rs. " + Rate);
+        System.out.println("Total Amount     : Rs. " + Total_amount);
+        System.out.println("Discount         : Rs. " + Discount);
 
         System.out.println("---------------------------------------");
 
         System.out.println("Final Amount : Rs. " + Final_amount);
+	System.out.println("---------------------------------------");
+
+
+	System.out.println("Thank You For Visiting!");
 
         System.out.println("======================================");
 
